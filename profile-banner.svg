@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="title desc">
+<title id="title">Josep — IT systems, networking and Android development</title><desc id="desc">Navy technology-themed banner with cyan network accents.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a152b"/><stop offset="1" stop-color="#17315a"/></linearGradient><linearGradient id="line"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#9ab4e8" stroke-opacity=".08"/></pattern></defs>
+<rect width="900" height="230" rx="18" fill="url(#bg)"/><rect width="900" height="230" rx="18" fill="url(#grid)"/>
+<rect x="34" y="30" width="168" height="29" rx="14.5" fill="#173f59" stroke="#38bdf8" stroke-opacity=".55"/><circle cx="51" cy="44.5" r="4" fill="#67e8f9"/><text x="64" y="49" font-family="Arial,sans-serif" font-size="11" fill="#d5faff" font-weight="bold" letter-spacing="1.3">OPEN TO LEARNING</text>
+<text x="35" y="118" font-family="Arial,sans-serif" font-size="56" font-weight="700" fill="#f5faff" letter-spacing="-1.6">Hi, I'm Josep.</text>
+<text x="37" y="151" font-family="Arial,sans-serif" font-size="17" fill="#a8d7f0">IT Systems  /  Networking  /  Android</text>
+<rect x="37" y="175" width="295" height="3" rx="1.5" fill="url(#line)"/><text x="37" y="202" fill="#91a6c5" font-family="monospace" font-size="13">BUILD · LEARN · COLLABORATE</text>
+<g stroke="#66c5f8" stroke-opacity=".3" fill="none" stroke-width="1.5"><path d="M590 68L675 31 764 72 843 46M590 68l51 77 35-114M641 145l100 35 23-108 79-26M741 180l96-39 6-95M641 145l123-73 73 69"/><circle cx="741" cy="110" r="82"/><circle cx="741" cy="110" r="59" stroke-dasharray="3 7"/></g>
+<g fill="#a5edff"><circle cx="590" cy="68" r="4"/><circle cx="675" cy="31" r="4"/><circle cx="764" cy="72" r="4"/><circle cx="843" cy="46" r="4"/><circle cx="641" cy="145" r="5"/><circle cx="741" cy="180" r="4"/><circle cx="837" cy="141" r="4"/></g>
+<circle cx="741" cy="110" r="43" fill="#102744" stroke="#59c8ed" stroke-width="1.5"/><circle cx="741" cy="110" r="47" fill="none" stroke="#64e3ff" stroke-opacity=".4"><animate attributeName="r" values="47;57;47" dur="3s" repeatCount="3"/><animate attributeName="opacity" values=".5;.1;.5" dur="3s" repeatCount="3"/></circle>
+<path d="M725 96l-15 14 15 14m32-28l15 14-15 14m-11-34l-10 40" fill="none" stroke="#defbff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
